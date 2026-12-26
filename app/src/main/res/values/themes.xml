@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AnuradhaFashion" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#0a58ca</item>
+        <item name="android:navigationBarColor">#f4f6f9</item>
+        <item name="android:windowBackground">#f4f6f9</item>
+    </style>
+</resources>
